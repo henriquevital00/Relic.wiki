@@ -1,1 +1,3 @@
-Projeto semestral da matéria de Engenharia de Software, ministrada no Centro Universitário FEI. Consiste em um aplicativo no qual o usuário pode solicitar o conserto de reliquias e os prestadores de serviços encontram essas requisições de consertos e a partir do contato de whatsapp de cada um acertam o preço, tempo e outros pontos importantes para ambas as partes.
+## O que é a Relic?
+
+A Relic é atualmente a maior referência mundial em consertos de relíquias, nosso app permite com que você publique sua relíquia quebrada, seja um vinil, quadro, estátua, qualquer coisa. A partir da sua publicação, nossa equipe colocará em sua requisição para prestadores de serviços profissionais, para te oferecer o melhor conserto pelo menor preço.
