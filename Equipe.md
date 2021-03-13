@@ -1,0 +1,2 @@
+## Antonio Muniz
+Graduando em Ciência da Computação pelo Centro Universitário FEI. Desenvolvedor de software júnior na Thales, e técnico de informática pela ETEC Lauro Gomes. Em 2019 foi um dos participantes da Maratona de Programação, representando a faculdade internacionalmente.
