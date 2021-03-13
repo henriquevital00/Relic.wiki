@@ -6,3 +6,6 @@ Aluno de Ciência da Computação no Centro Universitário e estagiário de back
 
 # [Gabriel Bueno](https://github.com/GabrielBueno200)
 Graduando em Ciência da Computação pelo Centro Universitário da FEI e técnico em Informática pela Internet pela ETEC, atualmente estou estagiando na área de desenvolvimento fullstack pela Invent, uma empresa do setor de automação industrial. Além disso, sou um dos atuais representantes da turma do 5º ciclo de CC.
+
+# [Henrique Vital Carvalho](https://github.com/henriquevital00)
+Graduando em Ciência da Computação pelo Centro Universitário da [FEI](https://portal.fei.edu.br/) e estágiario full stack na [IBM](https://www.ibm.com/) e trabalhei como estágiario no desenvolvimento de aplicações em C++ e Python e configuração de sistema Linux na [THALES](https://www.thalesgroup.com/en). Em 2019 fui monitor da Maratona de Programação [ICPC](https://icpc.global/), da qual também participei representando a universidade internacionalmente.
