@@ -1,6 +1,6 @@
 ### Projeto Relic
 
-* [Home][Home]
+* [Home]: https://github.com/henriquevital00/Relic/wiki
 * Descrição
 * Equipe
 * Lista de Atividades de Negócio
