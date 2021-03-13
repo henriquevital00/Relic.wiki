@@ -1,3 +1,0 @@
-# [Henrique Vital Carvalho](https://github.com/henriquevital00)
-
-Graduando em Ciência da Computação pelo Centro Universitário da [FEI](https://portal.fei.edu.br/) e estágiario full stack na [IBM](https://www.ibm.com/) e trabalhei como estágiario no desenvolvimento de aplicações em C++ e Python e configuração de sistema Linux na [THALES](https://www.thalesgroup.com/en). Em 2019 fui monitor da Maratona de Programação [ICPC](https://icpc.global/), da qual também participei representando a universidade internacionalmente.
