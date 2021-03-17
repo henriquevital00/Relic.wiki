@@ -11,3 +11,11 @@
 [members]: https://github.com/henriquevital00/Relic/wiki/Equipe
 [listBusiness]: https://github.com/henriquevital00/Relic/wiki/Lista-de-Atividades-de-Negócio
 [processBusiness]: https://github.com/henriquevital00/Relic/wiki/Processos-do-Negócio
+
+### Diagramas 
+
+* [Casos de Uso][useCases]
+* [Diagrama de Classes][classesD]
+
+[useCases]: https://github.com/henriquevital00/Relic/wiki/Casos-de-Uso
+[classesD]: https://github.com/henriquevital00/Relic/wiki/Descrição
