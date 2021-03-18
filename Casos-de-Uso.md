@@ -1,1 +1,1 @@
-![](https://github.com/henriquevital00/Relic/blob/main/useCases/useCases.png)
+![](https://github.com/henriquevital00/Relic/blob/main/useCases/useCases.jpg)
