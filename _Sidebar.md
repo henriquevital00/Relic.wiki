@@ -19,3 +19,13 @@
 
 [useCases]: https://github.com/henriquevital00/Relic/wiki/Casos-de-Uso
 [classesD]: https://github.com/henriquevital00/Relic/wiki/Descrição
+
+### Protótipos
+
+* [Protótipo - Cliente][protClient]
+* [Protótipo - Prestador de Serviços][protPrestServ]
+* [Protótipo - Ambos][protAmbos]
+
+[protClient]: https://github.com/henriquevital00/Relic/wiki/Protótipo-Cliente
+[protPrestServ]: https://github.com/henriquevital00/Relic/wiki/Protótipo-Prestador_de_Serviços
+[protAmbos]:https://github.com/henriquevital00/Relic/wiki/Protótipo-Ambos

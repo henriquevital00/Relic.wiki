@@ -1,1 +1,1 @@
-Welcome to the Relic wiki!
+![](https://github.com/henriquevital00/Relic/blob/main/Images/Logo.png)
