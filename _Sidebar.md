@@ -27,5 +27,5 @@
 * [Protótipo - Ambos][protAmbos]
 
 [protClient]: https://github.com/henriquevital00/Relic/wiki/Protótipo-Cliente
-[protPrestServ]: https://github.com/henriquevital00/Relic/wiki/Protótipo-Prestador_de_Serviços
+[protPrestServ]: https://github.com/henriquevital00/Relic/wiki/Protótipo-Prestador-de-Serviços
 [protAmbos]:https://github.com/henriquevital00/Relic/wiki/Protótipo-Ambos
