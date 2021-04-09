@@ -5,12 +5,14 @@
 * [Equipe][members]
 * [Lista de Atividades de Negócio][listBusiness]
 * [Processos do Negócio][processBusiness]
+* [Histórias de Usuários][userStories]
 
 [home]: https://github.com/henriquevital00/Relic/wiki/Home
 [description]: https://github.com/henriquevital00/Relic/wiki/Descrição
 [members]: https://github.com/henriquevital00/Relic/wiki/Equipe
 [listBusiness]: https://github.com/henriquevital00/Relic/wiki/Lista-de-Atividades-de-Negócio
 [processBusiness]: https://github.com/henriquevital00/Relic/wiki/Processos-do-Negócio
+[userStories]: https://github.com/henriquevital00/Relic/projects/2
 
 ### Diagramas 
 
