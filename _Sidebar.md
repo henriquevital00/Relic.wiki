@@ -18,7 +18,7 @@
 * [Diagrama de Classes][classesD]
 
 [useCases]: https://github.com/henriquevital00/Relic/wiki/Casos-de-Uso
-[classesD]: https://github.com/henriquevital00/Relic/wiki/Descrição
+[classesD]: https://github.com/henriquevital00/Relic/wiki/Diagrama-de-Classes
 
 ### Protótipos
 

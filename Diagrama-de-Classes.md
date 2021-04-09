@@ -1,0 +1,1 @@
+![](https://github.com/henriquevital00/Relic/blob/main/classDiagram/Diagrama%20de%20Classes.svg)
