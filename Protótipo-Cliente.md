@@ -20,11 +20,12 @@
 <img src="https://github.com/henriquevital00/Relic/blob/main/gifsClient/user_cadastrar_produto.gif" width="23%"/>
 </p>
 
-## Detalhes do pedido e interessados
+## Interessados
 <p align="center">
 <img src="https://github.com/henriquevital00/Relic/blob/main/gifsClient/user_selecionar_prestador.gif" width="23%"/>
-    <img src="https://github.com/henriquevital00/Relic/blob/main/Images/Order%20Details%20(General).png" width="23%"/> <img src="https://github.com/henriquevital00/Relic/blob/main/Images/Order%20Details%20(Interested).png" width="23%"/> <img src="https://github.com/henriquevital00/Relic/blob/main/Images/Order%20Details%20(Interested)%20(1).png" width="23%"/>
 </p>
+
+## Detalhes do pedido
 <p align="center">
-    <img src="https://github.com/henriquevital00/Relic/blob/main/Images/Order%20Details%20(Technician%20-%20Interested).png" width="23%"/> <img src="https://github.com/henriquevital00/Relic/blob/main/Images/Order%20Details%20(Technician%20-%20Uninterested).png" width="23%"/>
+    <img src="https://github.com/henriquevital00/Relic/blob/main/gifsClient/peido_andamento.gif" width="23%"/> 
 </p>
