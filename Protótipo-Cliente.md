@@ -15,6 +15,11 @@
     <img src="https://github.com/henriquevital00/Relic/blob/main/gifsClient/user_notificacao.gif" width="23%"/>
 </p>
 
+## Chamar Prestador
+<p align="center">
+<img src="https://github.com/henriquevital00/Relic/blob/main/gifsClient/user_chamar_prestador_q_nunca_viu_chat_.gif" width="23%"/>
+</p>
+
 ## Adicionar item
 <p align="center">
 <img src="https://github.com/henriquevital00/Relic/blob/main/gifsClient/user_cadastrar_produto.gif" width="23%"/>
