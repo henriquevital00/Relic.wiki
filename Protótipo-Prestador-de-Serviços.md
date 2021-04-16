@@ -15,14 +15,10 @@
 <img src="https://github.com/henriquevital00/Relic/blob/main/gifsPrestador/dar_lance.gif" width="23%"/>
 </p>
 
-## Tela Inicial
+## Visualizar meus pedidos e filtrá-los
 <p align="center">
     <img src="https://github.com/henriquevital00/Relic/blob/main/gifsPrestador/filtro.gif" width="23%"/>
-</p>
-
-## Filtro
-<p align="center">
-<img src="https://github.com/henriquevital00/Relic/blob/main/gifsPrestador/filtro.gif" width="23%"/>
+    <img src="https://github.com/henriquevital00/Relic/blob/main/gifsPrestador/prestador_andamento_pedido.gif" width="23%"/>
 </p>
 
 ## Tela do perfil
@@ -40,11 +36,6 @@
 ## Notificação
 <p align="center">
 <img src="https://github.com/henriquevital00/Relic/blob/main/gifsPrestador/notificacao.gif" width="23%"/>
-</p>
-
-## Pedidos em andamento
-<p align="center">
-<img src="https://github.com/henriquevital00/Relic/blob/main/gifsPrestador/prestador_andamento_pedido.gif" width="23%"/>
 </p>
 
 ## Detalhes do pedido
