@@ -35,3 +35,8 @@
 <p align="center">
     <img src="https://github.com/henriquevital00/Relic/blob/main/gifsClient/peido_andamento.gif" width="23%"/> 
 </p>
+
+## Selecionar Prestador
+<p align="center">
+    <img src="https://github.com/henriquevital00/Relic/blob/main/gifsClient/user_selecionar_prestador.gif" width="23%"/> 
+</p>
