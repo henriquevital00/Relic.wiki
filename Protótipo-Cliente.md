@@ -1,8 +1,18 @@
 # Protótipos do Cliente
 
-## Sign up e Login
+## Cadastro e Login
 <p align="center">
     <img src="https://github.com/henriquevital00/Relic/blob/main/gifsClient/criar_entrar_user.gif" width="23%"/>
+</p>
+
+## Publicar item
+<p align="center">
+<img src="https://github.com/henriquevital00/Relic/blob/main/gifsClient/user_cadastrar_produto.gif" width="23%"/>
+</p>
+
+## Andamento do pedido
+<p align="center">
+    <img src="https://github.com/henriquevital00/Relic/blob/main/gifsClient/peido_andamento.gif" width="23%"/> 
 </p>
 
 ## Tela inicial e tela do perfil
@@ -21,19 +31,9 @@
 <img src="https://github.com/henriquevital00/Relic/blob/main/gifsClient/user_comunicar_prestador_chat.gif" width="23%"/>
 </p>
 
-## Adicionar item
-<p align="center">
-<img src="https://github.com/henriquevital00/Relic/blob/main/gifsClient/user_cadastrar_produto.gif" width="23%"/>
-</p>
-
 ## Interessados
 <p align="center">
 <img src="https://github.com/henriquevital00/Relic/blob/main/gifsClient/user_selecionar_prestador.gif" width="23%"/>
-</p>
-
-## Detalhes do pedido
-<p align="center">
-    <img src="https://github.com/henriquevital00/Relic/blob/main/gifsClient/peido_andamento.gif" width="23%"/> 
 </p>
 
 ## Selecionar Prestador
