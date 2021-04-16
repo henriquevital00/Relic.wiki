@@ -26,10 +26,8 @@
 
 * [Protótipo - Cliente][protClient]
 * [Protótipo - Prestador de Serviços][protPrestServ]
-* [Protótipo - Ambos][protAmbos]
 * [Protótipo - Simulação][protSimula]
 
 [protClient]: https://github.com/henriquevital00/Relic/wiki/Protótipo-Cliente
 [protPrestServ]: https://github.com/henriquevital00/Relic/wiki/Protótipo-Prestador-de-Serviços
-[protAmbos]:https://github.com/henriquevital00/Relic/wiki/Protótipo-Ambos
 [protSimula]:https://github.com/henriquevital00/Relic/wiki/Prot%C3%B3tipo-Simula%C3%A7%C3%A3o
