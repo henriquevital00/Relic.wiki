@@ -18,6 +18,7 @@
 ## Chamar Prestador
 <p align="center">
 <img src="https://github.com/henriquevital00/Relic/blob/main/gifsClient/user_chamar_prestador_q_nunca_viu_chat_.gif" width="23%"/>
+<img src="https://github.com/henriquevital00/Relic/blob/main/gifsClient/user_comunicar_prestador_chat.gif" width="23%"/>
 </p>
 
 ## Adicionar item
