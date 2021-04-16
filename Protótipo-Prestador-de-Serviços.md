@@ -2,13 +2,24 @@
 
 ## Sign up e Login
 <p align="center">
-    <img src="https://github.com/henriquevital00/Relic/blob/main/Images/technician_Welcome.png" width="23%"/> <img src="https://github.com/henriquevital00/Relic/blob/main/Images/technician_Login.png" width="23%"/> <img src="https://github.com/henriquevital00/Relic/blob/main/Images/technician_Sign%20Up.png" width="23%"/> <img src="https://github.com/henriquevital00/Relic/blob/main/Images/technician_Sign%20Up%20(Terms).png" width="23%"/>
+    <img src="https://github.com/henriquevital00/Relic/blob/main/gifsPrestador/criar_entrar_prestador.gif" width="23%"/>
 </p>
 
-## Tela inicial e tela do perfil
+## Tela do perfil
 <p align="center">
-    <img src="https://github.com/henriquevital00/Relic/blob/main/Images/Technician%20Home.png" width="23%"/> <img src="https://github.com/henriquevital00/Relic/blob/main/Images/(Filtered)%20Technician%20Home.png" width="23%"/> <img src="https://github.com/henriquevital00/Relic/blob/main/Images/Technician%20Profile.png" width="23%"/> <img src="https://github.com/henriquevital00/Relic/blob/main/Images/Technician%20Profile(Edit).png" width="23%"/>
+    <img src="https://github.com/henriquevital00/Relic/blob/main/gifsPrestador/alterar_dados_usuario.gif" width="23%"/>
 </p>
+
+## Tela Inicial
+<p align="center">
+    <img src="https://github.com/henriquevital00/Relic/blob/main/gifsPrestador/filtro.gif" width="23%"/>
+</p>
+
+## Filtro
+<p align="center">
+<img src="https://github.com/henriquevital00/Relic/blob/main/gifsPrestador/filtro.gif" width="23%"/> <img 
+</p>
+
 
 ## Notificações, MarketPlace, Detalhes do pedido e proposta inicial
 <p align="center">
