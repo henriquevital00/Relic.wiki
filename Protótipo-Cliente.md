@@ -21,14 +21,14 @@
 <img src="https://github.com/henriquevital00/Relic/blob/main/gifsClient/user_comunicar_prestador_chat.gif" width="23%"/>
 </p>
 
-## Tela inicial e tela do perfil
-<p align="center">
-    <img src="https://github.com/henriquevital00/Relic/blob/main/gifsClient/user_alterar_dados_da_conta.gif" width="23%"/>
-</p>
-
 ## Notificações
 <p align="center">
     <img src="https://github.com/henriquevital00/Relic/blob/main/gifsClient/user_notificacao.gif" width="23%"/>
+</p>
+
+## Tela inicial e alteração de dados do perfil
+<p align="center">
+    <img src="https://github.com/henriquevital00/Relic/blob/main/gifsClient/user_alterar_dados_da_conta.gif" width="23%"/>
 </p>
 
 ## Interessados
