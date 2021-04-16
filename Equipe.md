@@ -1,5 +1,6 @@
 ## [Antonio Muniz](https://github.com/antuniooh)
-Graduando em Ciência da Computação pelo Centro Universitário FEI. Atuo como desenvolvedor de software júnior na Thales, onde trabalho no projeto STREV (Sistema Transportável para Rastreio de Engenhos em Voo) para o exército brasileiro. Além disso, sou técnico de informática pela ETEC Lauro Gomes. Em 2019 fui um dos participantes da Maratona de Programação, representando a faculdade internacionalmente. Gosto muito de literatura russa, do Corinthians, meu cachorro e de empada de frango.
+Graduando em Ciência da Computação pelo Centro Universitário FEI. Atualmente, sou Analista de TI Júnior no Itaú Unibanco. 
+Atuei como desenvolvedor de software júnior na Thales, onde trabalhei no projeto STREV (Sistema Transportável para Rastreio de Engenhos em Voo) para o exército brasileiro. Além disso, sou técnico de informática pela ETEC Lauro Gomes. Em 2019 fui um dos participantes da Maratona de Programação, representando a faculdade internacionalmente. Gosto muito de literatura russa, do Corinthians, meu cachorro e de empada de frango.
 
 ## [Gabriel Bueno](https://github.com/GabrielBueno200)
 Graduando em Ciência da Computação pelo Centro Universitário da FEI e técnico em Informática pela Internet pela ETEC, atualmente estou estagiando na área de desenvolvimento fullstack pela Invent, uma empresa do setor de automação industrial. Além disso, sou um dos atuais representantes da turma do 5º ciclo de CC.
