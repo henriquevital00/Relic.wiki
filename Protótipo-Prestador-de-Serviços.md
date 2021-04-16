@@ -17,9 +17,34 @@
 
 ## Filtro
 <p align="center">
-<img src="https://github.com/henriquevital00/Relic/blob/main/gifsPrestador/filtro.gif" width="23%"/> <img 
+<img src="https://github.com/henriquevital00/Relic/blob/main/gifsPrestador/filtro.gif" width="23%"/>
 </p>
 
+## Chamar Cliente
+<p align="center">
+<img src="https://github.com/henriquevital00/Relic/blob/main/gifsPrestador/chat_todos_que_conversei.gif" width="23%"/>
+<img src="https://github.com/henriquevital00/Relic/blob/main/gifsPrestador/cliente_nunca_tive_contato.gif" width="23%"/>
+</p>
+
+## Dar Lance
+<p align="center">
+<img src="https://github.com/henriquevital00/Relic/blob/main/gifsPrestador/dar_lance.gif" width="23%"/>
+</p>
+
+## Notificação
+<p align="center">
+<img src="https://github.com/henriquevital00/Relic/blob/main/gifsPrestador/notificacao.gif" width="23%"/>
+</p>
+
+## Pedidos em andamento
+<p align="center">
+<img src="https://github.com/henriquevital00/Relic/blob/main/gifsPrestador/prestador_andamento_pedido.gif" width="23%"/>
+</p>
+
+## Detalhes do pedido
+<p align="center">
+<img src="https://github.com/henriquevital00/Relic/blob/main/gifsPrestador/ver_detalhes_pedido.gif" width="23%"/>
+</p>
 
 ## Notificações, MarketPlace, Detalhes do pedido e proposta inicial
 <p align="center">
