@@ -37,3 +37,8 @@
 <p align="center">
     <img src="https://github.com/henriquevital00/Relic/blob/main/gifsPrestador/alterar_dados_usuario.gif" width="23%"/>
 </p>
+
+## MarketPlace
+<p align="center">
+    <img src="https://github.com/henriquevital00/Relic/blob/main/gifsPrestador/marketplace.gif" width="23%"/>
+</p>
