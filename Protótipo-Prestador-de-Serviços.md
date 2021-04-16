@@ -7,7 +7,7 @@
 
 ## Pesquisa de Itens
 <p align="center">
-<img src="https://github.com/henriquevital00/Relic/blob/main/Images/Technician%20Marketplace.png" width="23%"/>
+<img src="https://github.com/henriquevital00/Relic/blob/main/gifsPrestador/marketplace.gif" width="23%"/>
 </p>
 
 ## Propor preço inicial
