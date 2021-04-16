@@ -40,3 +40,8 @@
 <p align="center">
     <img src="https://github.com/henriquevital00/Relic/blob/main/gifsClient/user_selecionar_prestador.gif" width="23%"/> 
 </p>
+
+## Remover Prestador
+<p align="center">
+<img src="https://github.com/henriquevital00/Relic/blob/main/gifsClient/user_remover_prestador.gif" width="23%"/> 
+</p>
