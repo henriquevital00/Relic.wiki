@@ -15,10 +15,11 @@
 <img src="https://github.com/henriquevital00/Relic/blob/main/gifsPrestador/dar_lance.gif" width="23%"/>
 </p>
 
-## Visualizar meus pedidos e filtrá-los
+## Visualizar os pedidos e filtrá-los
 <p align="center">
     <img src="https://github.com/henriquevital00/Relic/blob/main/gifsPrestador/filtro.gif" width="23%"/>
     <img src="https://github.com/henriquevital00/Relic/blob/main/gifsPrestador/prestador_andamento_pedido.gif" width="23%"/>
+   <img src="https://github.com/henriquevital00/Relic/blob/main/gifsPrestador/ver_detalhes_pedido.gif" width="23%"/>
 </p>
 
 ## Comunicação com Cliente
@@ -30,20 +31,9 @@
 ## Notificação
 <p align="center">
 <img src="https://github.com/henriquevital00/Relic/blob/main/gifsPrestador/notificacao.gif" width="23%"/>
-<img src="https://github.com/henriquevital00/Relic/blob/main/Images/List%20Notifications%20(tech).png" width="23%"/>
 </p>
 
-## Tela do perfil
+## Alterar e visualizar dados de perfil
 <p align="center">
     <img src="https://github.com/henriquevital00/Relic/blob/main/gifsPrestador/alterar_dados_usuario.gif" width="23%"/>
-</p>
-
-## Detalhes do pedido
-<p align="center">
-<img src="https://github.com/henriquevital00/Relic/blob/main/gifsPrestador/ver_detalhes_pedido.gif" width="23%"/>
-</p>
-
-## Notificações, MarketPlace, Detalhes do pedido e proposta inicial
-<p align="center">
-     <img src="https://github.com/henriquevital00/Relic/blob/main/Images/Order%20Details%20(Match).png" width="23%"/> <img src="https://github.com/henriquevital00/Relic/blob/main/Images/Order%20Details%20(Bit).png" width="23%"/>
 </p>
