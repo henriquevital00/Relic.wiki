@@ -15,6 +15,12 @@
     <img src="https://github.com/henriquevital00/Relic/blob/main/gifsClient/peido_andamento.gif" width="23%"/> 
 </p>
 
+## Comunicação com o Prestador
+<p align="center">
+<img src="https://github.com/henriquevital00/Relic/blob/main/gifsClient/user_chamar_prestador_q_nunca_viu_chat_.gif" width="23%"/>
+<img src="https://github.com/henriquevital00/Relic/blob/main/gifsClient/user_comunicar_prestador_chat.gif" width="23%"/>
+</p>
+
 ## Tela inicial e tela do perfil
 <p align="center">
     <img src="https://github.com/henriquevital00/Relic/blob/main/gifsClient/user_alterar_dados_da_conta.gif" width="23%"/>
@@ -23,12 +29,6 @@
 ## Notificações
 <p align="center">
     <img src="https://github.com/henriquevital00/Relic/blob/main/gifsClient/user_notificacao.gif" width="23%"/>
-</p>
-
-## Chamar Prestador
-<p align="center">
-<img src="https://github.com/henriquevital00/Relic/blob/main/gifsClient/user_chamar_prestador_q_nunca_viu_chat_.gif" width="23%"/>
-<img src="https://github.com/henriquevital00/Relic/blob/main/gifsClient/user_comunicar_prestador_chat.gif" width="23%"/>
 </p>
 
 ## Interessados
