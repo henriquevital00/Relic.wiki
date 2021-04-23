@@ -10,6 +10,21 @@
 <img src="https://github.com/henriquevital00/Relic/blob/main/Gifs/gifsClient/user_cadastrar_produto.gif" width="23%"/>
 </p>
 
+## Interessados
+<p align="center">
+<img src="https://github.com/henriquevital00/Relic/blob/main/Gifs/gifsClient/user_selecionar_prestador.gif" width="23%"/>
+</p>
+
+## Selecionar Prestador
+<p align="center">
+    <img src="https://github.com/henriquevital00/Relic/blob/main/Gifs/gifsClient/user_selecionar_prestador.gif" width="23%"/> 
+</p>
+
+## Remover Prestador
+<p align="center">
+<img src="https://github.com/henriquevital00/Relic/blob/main/Gifs/gifsClient/user_remover_prestador.gif" width="23%"/> 
+</p>
+
 ## Andamento do pedido
 <p align="center">
     <img src="https://github.com/henriquevital00/Relic/blob/main/Gifs/gifsClient/peido_andamento.gif" width="23%"/> 
@@ -29,19 +44,4 @@
 ## Tela inicial e alteração de dados do perfil
 <p align="center">
     <img src="https://github.com/henriquevital00/Relic/blob/main/Gifs/gifsClient/user_alterar_dados_da_conta.gif" width="23%"/>
-</p>
-
-## Interessados
-<p align="center">
-<img src="https://github.com/henriquevital00/Relic/blob/main/Gifs/gifsClient/user_selecionar_prestador.gif" width="23%"/>
-</p>
-
-## Selecionar Prestador
-<p align="center">
-    <img src="https://github.com/henriquevital00/Relic/blob/main/Gifs/gifsClient/user_selecionar_prestador.gif" width="23%"/> 
-</p>
-
-## Remover Prestador
-<p align="center">
-<img src="https://github.com/henriquevital00/Relic/blob/main/Gifs/gifsClient/user_remover_prestador.gif" width="23%"/> 
 </p>
