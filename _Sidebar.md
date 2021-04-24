@@ -18,9 +18,11 @@
 
 * [Casos de Uso][useCases]
 * [Diagrama de Classes][classesD]
+* [Diagrama de Sequência][sequenceD]
 
 [useCases]: https://github.com/henriquevital00/Relic/wiki/Casos-de-Uso
 [classesD]: https://github.com/henriquevital00/Relic/wiki/Diagrama-de-Classes
+[sequenceD]: https://github.com/henriquevital00/Relic/wiki/Diagrama-de-Sequência
 
 ### Protótipos
 
