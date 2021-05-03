@@ -1,10 +1,5 @@
-## Cliente
-<a href="https://www.figma.com/proto/b9z7I1oRjL27k6tBqsvQ6h/Projeto-de-Eng-de-Soft?node-id=430%3A4262&scaling=scale-down-width&page-id=390%3A4260" target="_blank">Apresentação no Figma</a>
+## Diagramas de Sequências
+<a href="https://github.com/henriquevital00/Relic/wiki/Diagrama-de-Sequ%C3%AAncia---Cliente" target="_self">Diagrama de Sequência do Cliente</a>
 <br>
 <br>
-![](https://github.com/henriquevital00/Relic/blob/main/SequenceDiagram/Customer.jpg)
-## Prestador
-<a href="https://www.figma.com/proto/b9z7I1oRjL27k6tBqsvQ6h/Projeto-de-Eng-de-Soft?node-id=430%3A4263&scaling=scale-down-width&page-id=390%3A4260" target="_blank">Apresentação no Figma</a>
-<br>
-<br>
-![](https://github.com/henriquevital00/Relic/blob/main/SequenceDiagram/Repairer.jpg)
+<a href="https://github.com/henriquevital00/Relic/wiki/Diagrama-de-Sequ%C3%AAncia---Prestador-de-Servi%C3%A7os" target="_self">Diagrama de Sequência do Prestador de Serviço</a>
