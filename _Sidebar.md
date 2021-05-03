@@ -19,10 +19,14 @@
 * [Casos de Uso][useCases]
 * [Diagrama de Classes][classesD]
 * [Diagrama de Sequência][sequenceD]
+  * [Cliente][sequenceDC]
+  * [Prestador de Serviços][sequenceDP]
 
 [useCases]: https://github.com/henriquevital00/Relic/wiki/Casos-de-Uso
 [classesD]: https://github.com/henriquevital00/Relic/wiki/Diagrama-de-Classes
 [sequenceD]: https://github.com/henriquevital00/Relic/wiki/Diagrama-de-Sequência
+[sequenceDC]: https://github.com/henriquevital00/Relic/wiki/Diagrama-de-Sequ%C3%AAncia---Cliente
+[sequenceDP]: https://github.com/henriquevital00/Relic/wiki/Diagrama-de-Sequ%C3%AAncia---Prestador-de-Servi%C3%A7os
 
 ### Protótipos
 
